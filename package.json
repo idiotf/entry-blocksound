@@ -1,0 +1,17 @@
+{
+  "name": "entry-blocksound",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/lodash": "^4.17.21",
+    "tsdown": "^0.18.4"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "watch": "bun tsdown -w --sourcemap",
+    "build": "bun tsdown"
+  }
+}

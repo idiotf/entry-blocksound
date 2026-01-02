@@ -1,0 +1,12 @@
+{
+  "name": "Entry BlockSound",
+  "description": "엔트리에서 블록을 끼우거나 삭제할 때 나는 소리를 변경할 수 있게 해줍니다.",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "content_scripts": [{
+    "matches": ["https://playentry.org/*"],
+    "js": ["dist/index.iife.js"],
+    "run_at": "document_start",
+    "world": "MAIN"
+  }]
+}
